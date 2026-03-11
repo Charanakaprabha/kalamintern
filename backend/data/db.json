@@ -1,0 +1,45 @@
+{
+  "users": [
+    {
+      "_id": "admin_1",
+      "name": "System Admin",
+      "email": "admin@vidyarthi.com",
+      "password": "$2b$10$AdaXyzDA/Ko19VL77yLlBe.UnLL0g/YXIsO3Qp2BPdXpvoFt4qiWe",
+      "role": "admin",
+      "status": "active",
+      "createdAt": "2026-03-08T05:54:08.922Z"
+    },
+    {
+      "_id": "1772949346694",
+      "name": "batman",
+      "email": "doyouknowmwdou@gmail.com",
+      "password": "$2b$10$jRNvEDesJR6nqKyJu/lpl.vCIqve0RKghETjanRJc9qA1YKTFm95G",
+      "role": "student",
+      "status": "active",
+      "createdAt": "2026-03-08T05:55:46.694Z"
+    },
+    {
+      "_id": "1772949428526",
+      "name": "alfred",
+      "email": "doyouknowmwdu@gmail.com",
+      "password": "$2b$10$jMXuwS4rGHqwZw6ms0d.tuMoVzuPW9W2P4qG0u8Lo7AzR94E87LO.",
+      "role": "employer",
+      "status": "approved",
+      "createdAt": "2026-03-08T05:57:08.526Z"
+    }
+  ],
+  "internships": [
+    {
+      "_id": "1772949956841",
+      "title": "Vexamo",
+      "description": "Vexamo",
+      "employerId": "1772949428526",
+      "status": "active",
+      "createdAt": "2026-03-08T06:05:56.841Z"
+    }
+  ],
+  "trainings": [],
+  "fellowships": [],
+  "applications": [],
+  "certificates": []
+}
